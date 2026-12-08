@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy · LinguaFit</title>
+  <style>
+    :root { --brand: #0f766e; --text: #1f2937; --muted: #6b7280; --bg: #ffffff; }
+    @media (prefers-color-scheme: dark) { :root { --brand: #5eead4; --text: #e5e7eb; --muted: #9ca3af; --bg: #111827; } }
+    body { font: 16px/1.6 system-ui, -apple-system, sans-serif; color: var(--text); background: var(--bg);
+      max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+    h1 { color: var(--brand); margin-bottom: 4px; }
+    h2 { margin-top: 32px; font-size: 20px; }
+    .muted { color: var(--muted); }
+    code { font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="muted">LinguaFit · Last updated: 9 December 2026</p>
+
+  <p>LinguaFit is a Chrome extension that greys out job postings on LinkedIn job search pages when they are written in languages you have not chosen, and can write a cover letter and a match assessment from a resume you upload. This policy explains what it does with data. In short: <strong>everything stays in your browser unless you ask it to generate a cover letter or match. The extension has no servers of its own, collects nothing and shares nothing.</strong></p>
+
+  <h2>What the extension reads</h2>
+  <ul>
+    <li><strong>Job postings on linkedin.com.</strong> On LinkedIn pages you visit, the extension reads the job cards in the search results and the text of each job description, so it can work out the posting's language.</li>
+    <li><strong>To read a posting's text</strong>, it asks LinkedIn for that job's details, the same request the LinkedIn page makes when you open the job. This request goes only to linkedin.com and uses the LinkedIn session your browser already has. The extension never sees, stores or sends your LinkedIn password. You can turn this off in the popup ("Check jobs automatically"); then only jobs you open yourself are checked.</li>
+    <li><strong>Language detection</strong> uses Chrome's built-in, offline language detector. No text is sent to any language service.</li>
+    <li><strong>Your resume</strong>, only if you upload one, to generate cover letters and match assessments.</li>
+  </ul>
+
+  <h2>What the extension stores</h2>
+  <ul>
+    <li><strong>Your settings:</strong> accepted languages, threshold, on/off switches. These are saved with Chrome's <code>storage.sync</code>, so Chrome may sync them between your own signed-in Chrome browsers, as it does for all extension settings.</li>
+    <li><strong>The taught layout</strong> (only if you use "Teach the layout"): a short description of the page structure, such as <code>body &gt; div &gt; main &gt; ul &gt; li</code>. It is saved locally with <code>storage.local</code>.</li>
+    <li><strong>Your resume text and your AI settings, including your API key.</strong> These are saved locally with <code>storage.local</code> only — they are <strong>never</strong> synced to other devices or sent anywhere except as described below.</li>
+    <li><strong>Your match history:</strong> for each match assessment you generate, the job's title, company, link, score and the requirements checked. It is saved locally with <code>storage.local</code>, never synced or sent anywhere, and you can export or clear it from the popup at any time.</li>
+    <li>Job texts and language results are kept <strong>in memory only</strong> while the page is open, and are discarded when you close or reload it.</li>
+  </ul>
+
+  <h2>What is sent when you generate a cover letter or match</h2>
+  <p>Generating a cover letter and match assessment is always started by you, by pressing the button. It sends, directly from your browser to the AI endpoint you configured (with the API key you entered):</p>
+  <ul>
+    <li>the text of your uploaded resume, and</li>
+    <li>the title, company and description of the job you currently have open.</li>
+  </ul>
+  <p>No other data is included. The request goes straight from your browser to that endpoint — never through us, as we have no servers. What that endpoint does with the data is governed by the provider's own privacy policy, so choose a provider you trust.</p>
+
+  <h2>What the extension does not do</h2>
+  <ul>
+    <li>It does not collect, transmit, sell or share any personal data or browsing activity (the only requests outside LinkedIn are the ones you start yourself: testing your API key, which sends only the key to your chosen endpoint, and generating a cover letter or match).</li>
+    <li>It has no analytics, tracking or ads.</li>
+    <li>It does not run on any website except linkedin.com.</li>
+    <li>It does not load or run any code from the internet; the PDF and Word readers (pdf.js, JSZip) are bundled with the extension and run locally.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be published at this same address with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="mailto:luca.brugaletta@outlook.com">luca.brugaletta@outlook.com</a></p>
+
+  <p class="muted"><em>LinguaFit is an independent project and is not affiliated with, endorsed by or sponsored by LinkedIn Corporation.</em></p>
+</body>
+</html>

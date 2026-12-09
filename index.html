@@ -33,7 +33,7 @@
   <ul>
     <li><strong>Your settings:</strong> accepted languages, threshold, on/off switches. These are saved with Chrome's <code>storage.sync</code>, so Chrome may sync them between your own signed-in Chrome browsers, as it does for all extension settings.</li>
     <li><strong>The taught layout</strong> (only if you use "Teach the layout"): a short description of the page structure, such as <code>body &gt; div &gt; main &gt; ul &gt; li</code>. It is saved locally with <code>storage.local</code>.</li>
-    <li><strong>Your resume text and your AI settings, including your API key.</strong> These are saved locally with <code>storage.local</code> only — they are <strong>never</strong> synced to other devices or sent anywhere except as described below.</li>
+    <li><strong>Your resume text, your cover-letter instructions and your AI settings, including your API key.</strong> These are saved locally with <code>storage.local</code> only — they are <strong>never</strong> synced to other devices or sent anywhere except as described below.</li>
     <li><strong>Your match history:</strong> for each match assessment you generate, the job's title, company, link, score and the requirements checked. It is saved locally with <code>storage.local</code>, never synced or sent anywhere, and you can export or clear it from the popup at any time.</li>
     <li>Job texts and language results are kept <strong>in memory only</strong> while the page is open, and are discarded when you close or reload it.</li>
   </ul>
@@ -41,8 +41,9 @@
   <h2>What is sent when you generate a cover letter or match</h2>
   <p>Generating a cover letter and match assessment is always started by you, by pressing the button. It sends, directly from your browser to the AI endpoint you configured (with the API key you entered):</p>
   <ul>
-    <li>the text of your uploaded resume, and</li>
-    <li>the title, company and description of the job you currently have open.</li>
+    <li>the text of your uploaded resume,</li>
+    <li>the title, company and description of the job you currently have open, and</li>
+    <li>any instructions you wrote for the cover letter.</li>
   </ul>
   <p>No other data is included. The request goes straight from your browser to that endpoint — never through us, as we have no servers. What that endpoint does with the data is governed by the provider's own privacy policy, so choose a provider you trust.</p>
 
